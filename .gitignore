@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Generated outputs
+outputs/
+alerts_snapshots/
+alert_snapshot.jpg
+
+# Demo videos
+drone.mp4
+drone2.mp4
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
