@@ -3,8 +3,8 @@ import time
 import os
 from datetime import datetime
 
-BOT_TOKEN = "8713309878:AAG3WlxUWINHC9ioMVBJCGgGndSl6bOSs6I"   
-CHAT_ID   = "5688832303"   
+BOT_TOKEN = "telegram bot id"   
+CHAT_ID   = "chat id"   
 
 # Cooldown: same alert baar baar na bheje (seconds)
 last_sent_time = 0
